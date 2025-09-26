@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic-Tac-Toe History</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <style>
+    body { display:flex; justify-content:center; padding:20px; background:#000; color:#00ff66; font-family:"Courier New", monospace; }
+    .ttt-wrapper { max-width:720px; width:100%; background:rgba(13,13,13,0.92); border:2px solid #009944; border-radius:12px; padding:20px; box-shadow:0 0 12px rgba(0,255,102,0.18); }
+    h1 { color:#66ff99; text-align:center; margin-bottom:16px; }
+    p { line-height:1.6; color:#99ffb2; }
+    a.btn { display:inline-block; margin-top:20px; text-align:center; text-decoration:none; }
+    @media (max-width:520px){ .ttt-wrapper{padding:12px;} }
+  </style>
+</head>
+<body>
+  <div class="ttt-wrapper card">
+    <h1>Tic-Tac-Toe Tarixi</h1>
+    <p>
+      Tic-Tac-Toe o‘yini (ba’zan Noughts and Crosses yoki Xs va Os deb ataladi)
+      insoniyat tarixida eng oddiy va strategik o‘yinlardan biri hisoblanadi.
+      Ushbu o‘yinning asosiy g‘oyasi 3x3 katakchada belgilarni joylashtirib,
+      gorizontal, vertikal yoki diagonal bo‘yicha ketma-ket uchta belgi qo‘yishdir.
+    </p>
+    <p>
+      O‘yin qadimiy davrlardan boshlab mavjud bo‘lib, turli madaniyatlarda o‘ynalgan.
+      Oddiy qoidalari va tezkor strategiyasi bilan mashhurlikka erishgan.
+      Bolalar ham, kattalar ham o‘ynashga qiziqishadi.
+      Bu o‘yin mantiqiy fikrlash va rejalashtirish ko‘nikmalarini rivojlantiradi.
+    </p>
+    <p>
+      Ushbu web-versiya Flask va JavaScript yordamida yaratilgan bo‘lib,
+      foydalanuvchilarga interaktiv o‘yin oynasini taqdim etadi.
+      X va O bilan o‘ynash, undo va reset funksiyalaridan foydalanish mumkin.
+      Shuningdek, o‘yin qoidalarini eslab turadigan hintlar ham mavjud.
+    </p>
+
+    <p style="text-align:right; margin-top:30px; font-weight:bold; font-size:1.1rem;">
+      Created with ❤️ by
+      <a href="https://project.coderboys.uz/" target="_blank"
+         style="background: linear-gradient(90deg, #00ff66, #66ff99);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                font-weight:900;
+                text-decoration:none;
+                text-shadow: 0 0 8px #00ff66, 0 0 12px #66ff99;
+                transition: all 0.2s ease;">
+         CoderBoys
+      </a>
+    </p>
+
+
+    <a href="{{ url_for('index') }}" class="btn">Back to Game</a>
+  </div>
+</body>
+</html>

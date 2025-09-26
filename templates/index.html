@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic-Tac-Toe — Matrix Hub</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="ttt-wrapper card" role="application" aria-labelledby="ttt-title">
+    <h1 id="ttt-title">Tic-Tac-Toe</h1>
+
+    <div class="controls">
+      <div class="score">
+        <span>X: <span id="score-x">0</span></span>
+        <span>O: <span id="score-o">0</span></span>
+      </div>
+
+      <div class="actions">
+        <button id="undo-btn" class="btn" type="button">Undo</button>
+        <button id="reset-btn" class="btn" type="button">Reset</button>
+        <button id="reset-scores-btn" class="btn" type="button">Reset Scores</button>
+        <button id="history-btn" class="btn" type="button" onclick="window.location.href='{{ url_for('history') }}'">History</button>
+      </div>
+    </div>
+
+    <div id="board" class="ttt-board" role="grid"></div>
+
+    <p class="hint">Use arrows + Enter/Space to play. Esc closes overlay.</p>
+  </div>
+
+  <div id="result-overlay" class="result-overlay">
+    <div class="result-box">
+      <div id="result-text"></div>
+      <div>
+        <button id="play-again" class="btn">Play Again</button>
+        <button id="close-result" class="btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
